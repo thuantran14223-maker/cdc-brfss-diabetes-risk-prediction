@@ -1,0 +1,6 @@
+Metric,Logistic Regression,Random Forest,Difference (RF - LR)
+Accuracy,0.862,0.732,-0.13
+Precision,0.517,0.313,-0.204
+Recall,0.158,0.77,0.612
+F1-score,0.242,0.445,0.203
+ROC-AUC,0.819,0.824,0.005
