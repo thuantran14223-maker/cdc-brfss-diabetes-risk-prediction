@@ -255,7 +255,6 @@ cdc-brfss-diabetes-risk-prediction/
 │
 ├── models/
 │   ├── logistic_regression_model.pkl
-│   ├── random_forest_model.pkl
 │   ├── standard_scaler.pkl
 │   ├── feature_names.pkl
 │   ├── logistic_predictions.csv
