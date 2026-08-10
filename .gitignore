@@ -19,3 +19,4 @@ data/raw/
 # Temporary files
 *.tmp
 *.log
+models/random_forest_model.pkl
